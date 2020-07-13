@@ -27,5 +27,5 @@ Le code comportera au moins une collection ou un map.
 
 
 
-Lien Github:  https://github.com/AmelieC/Puissance4Java.git
+Lien Github:  https://github.com/AmelieC/Puissance4Java.git <br>
 Lien Wiki: https://github.com/AmelieC/Puissance4Java/wiki/Home/_edit
