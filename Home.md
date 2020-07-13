@@ -1,10 +1,10 @@
-## Amélie Courtin								## Le 13/07/20
+## Amélie Courtin							 ## Le 13/07/20
 
 
 
 
 
-				       #  Puissance 4
+				        # Puissance 4
 
 		
 
