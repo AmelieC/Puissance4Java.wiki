@@ -13,17 +13,33 @@
 Je vais réaliser le jeu du puissance 4. 
 Les règles du jeu sont les suivantes:
 Il y a une grille de 42 emplacements  répartis en 6 lignes et 7 colonnes.
-Il y a 42 jetons de 2 couleurs différentes et 2 joueurs.
+J'ai ajouté la possibilité de pouvoir jouer sur une grille qui peut comporter 4, 7 ou 20 colonnes et entre 4 et 20 lignes.
+Les jetons sont de 2 couleurs différentes et il y a 2 joueurs.
 
 ### La partie:
 
 Pour commencer une partie le premier joueur choisit une couleur de pion et place son pion ou il veut. Ensuite c’est le joueur 2 qui va placer son pion là où il le souhaite.
-Pour gagner la partie, il suffit d’être le premier à aligner 4 jetons de sa couleur horizontalement, verticalement et diagonalement.
-Si lors d’une partie, tous les jetons sont joués sans qu’il y est d’alignement de jetons, la partie est déclaré nulle.
+Pour gagner la partie, il suffit d’être le premier à aligner 4 jetons de sa couleur horizontalement et verticalement je n'ai malheureusement pas eu le temps d'implémenter le fait de pouvoir gagner en diagonale.
+Si lors d’une partie, la grille est remplie sans qu’il y est d’alignement de jetons, la partie est déclaré nulle.
 
-Je vais réaliser une interface console ainsi qu’une autre graphique.
-Le code sera organisé en respectant l’architecture MVC.
-Le code comportera au moins une collection ou un map.
+
+Mon projet a été réalisé en respectant l’architecture MVC ( modèle, vue, contrôleur).Chaque classe du modèle a son contrôleur.
+Mes deux vues sont la vue console et la vue de l’interface graphique.
+J’ai  bien utilisé la notion d'héritage ( un joueur hérite d’une personne ), j’ai aussi utilisé une HashMap pour stocker les coordonnées des jetons et une arrayListe pour les joueurs.
+ 
+
+
+
+Implémentation et robustesse:
+J’ai utilisé des exceptions pour vérifier chaque input du joueur ( pour vérifier qu’il n'entre pas une lettre quand on attend un chiffre par exemple) des if pour que le joueur place son jeton dans une colonne comprise entre 1 et 7 si la partie se joue avec une grille avec 7 colonne.
+Lorsqu’une colonne est remplie, le joueur ne peut plus y placer de jeton et si toute la grille est remplie alors il y a un match nul.
+
+Bilan:
+
+Réaliser ce projet seule m’a permis de vraiment me poser les bonnes questions, de cibler clairement les points qui me posaient problème avant.
+Je suis vraiment contente d’être arrivée à ce résultat même si ca a pris quelques années, je me sens plus à l’aise avec l’orienté objet et avec la maîtrise de java.
+C’est en effet la première fois que je peux présenter un jeu fonctionnel et une interface graphique, malgrés tout j’aurais aimé avoir un peu plus de temps pour approfondir certain aspects, la règle du jeu supplémentaire, améliorer l’interface graphique, prendre le temps de faire des classes de test.
+
 
 
 
