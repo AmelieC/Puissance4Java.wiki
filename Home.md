@@ -1,11 +1,11 @@
-* ## Amélie Courtin							  
+## Amélie Courtin							  
 
 
 
 
 
-				         Puissance 4
-1. ## Analyse:
+				                          Puissance 4
+## Analyse:
 
 
 
@@ -19,7 +19,8 @@ Les jetons sont de 2 couleurs différentes et il y a 2 joueurs.
 ### La partie:
 
 Lorsque l'on démarre la vue console, on tombe sur un menu qui nous propose de lancer une partie ou de quitter, si on commence la partie les joueurs doivent entrer leur nom et un symbole ( R ou J ) leur sera attribué.
-Pour gagner la partie, il suffit d’être le premier à aligner 4 jetons de sa couleur horizontalement et verticalement je n'ai malheureusement pas eu le temps d'implémenter le fait de pouvoir gagner en diagonale.
+Ils jouerons ensuite chacun leur tour. 
+Pour gagner la partie, il suffit d’être le premier à aligner 4 jetons de sa couleur horizontalement et verticalement, je n'ai malheureusement pas eu le temps d'implémenter le fait de pouvoir gagner en diagonale.
 Si lors d’une partie, la grille est remplie sans qu’il y est d’alignement de jetons, la partie est déclaré nulle.
 
 #### UML : <br>
@@ -28,7 +29,7 @@ Si lors d’une partie, la grille est remplie sans qu’il y est d’alignement 
 
 Mon projet a été réalisé en respectant l’architecture MVC ( modèle, vue, contrôleur).Chaque classe du modèle a son contrôleur. <br>
 Mes deux vues sont la vue console et la vue de l’interface graphique.
-J’ai  bien utilisé la notion d'héritage ( un joueur hérite d’une personne ), j’ai aussi utilisé une HashMap pour stocker les coordonnées des jetons et une arrayListe pour les joueurs.
+J’ai  bien utilisé la notion d'héritage ( un joueur hérite d’une personne ), j’ai aussi utilisé une HashMap pour stocker les coordonnées des jetons et une arrayList pour les joueurs.
  
 
 
