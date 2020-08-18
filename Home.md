@@ -25,7 +25,7 @@ Si lors d’une partie, la grille est remplie sans qu’il y est d’alignement 
 
 UML : <br>
 
-![alt tag](https//user-images.githubusercontent.com/22935657/90554441-27f60500-e196-11ea-9945-32b455a9a2e4.png)
+![alt tag](https://user-images.githubusercontent.com/22935657/90554441-27f60500-e196-11ea-9945-32b455a9a2e4.png)
 
 Mon projet a été réalisé en respectant l’architecture MVC ( modèle, vue, contrôleur).Chaque classe du modèle a son contrôleur. <br>
 Mes deux vues sont la vue console et la vue de l’interface graphique.
