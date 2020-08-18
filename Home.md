@@ -34,7 +34,7 @@ J’ai  bien utilisé la notion d'héritage ( un joueur hérite d’une personne
 
 
 
-####Implémentation et robustesse: <br>
+#### Implémentation et robustesse: <br>
 
 J’ai utilisé des exceptions pour vérifier chaque input du joueur ( pour vérifier qu’il n'entre pas une lettre quand on attend un chiffre par exemple) des if pour que le joueur place son jeton dans une colonne comprise entre 1 et 7 si la partie se joue avec une grille avec 7 colonne.
 Lorsqu’une colonne est remplie, le joueur ne peut plus y placer de jeton et si toute la grille est remplie alors il y a un match nul.
