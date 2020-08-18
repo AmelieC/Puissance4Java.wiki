@@ -5,12 +5,13 @@
 
 
 				         Puissance 4
+###Analyse:
 
-		
+
 
 ### Descriptif: 
 
-Je vais réaliser le jeu du puissance 4. 
+J'ai réaliser le jeu du puissance 4. <br>
 Les règles du jeu sont les suivantes: <br>
 Il y a une grille de 42 emplacements  répartis en 6 lignes et 7 colonnes.
 J'ai ajouté la possibilité de pouvoir jouer sur une grille qui peut comporter 4, 7 ou 20 colonnes et entre 4 et 20 lignes.
@@ -23,18 +24,19 @@ Pour gagner la partie, il suffit d’être le premier à aligner 4 jetons de sa 
 Si lors d’une partie, la grille est remplie sans qu’il y est d’alignement de jetons, la partie est déclaré nulle.
 
 
-Mon projet a été réalisé en respectant l’architecture MVC ( modèle, vue, contrôleur).Chaque classe du modèle a son contrôleur.
+Mon projet a été réalisé en respectant l’architecture MVC ( modèle, vue, contrôleur).Chaque classe du modèle a son contrôleur. <br>
 Mes deux vues sont la vue console et la vue de l’interface graphique.
 J’ai  bien utilisé la notion d'héritage ( un joueur hérite d’une personne ), j’ai aussi utilisé une HashMap pour stocker les coordonnées des jetons et une arrayListe pour les joueurs.
  
 
 
 
-Implémentation et robustesse:
+Implémentation et robustesse: <br>
+
 J’ai utilisé des exceptions pour vérifier chaque input du joueur ( pour vérifier qu’il n'entre pas une lettre quand on attend un chiffre par exemple) des if pour que le joueur place son jeton dans une colonne comprise entre 1 et 7 si la partie se joue avec une grille avec 7 colonne.
 Lorsqu’une colonne est remplie, le joueur ne peut plus y placer de jeton et si toute la grille est remplie alors il y a un match nul.
 
-Bilan:
+Bilan: <br>
 
 Réaliser ce projet seule m’a permis de vraiment me poser les bonnes questions, de cibler clairement les points qui me posaient problème avant.
 Je suis vraiment contente d’être arrivée à ce résultat même si ca a pris quelques années, je me sens plus à l’aise avec l’orienté objet et avec la maîtrise de java.
