@@ -11,7 +11,7 @@
 ### Descriptif: 
 
 Je vais réaliser le jeu du puissance 4. 
-Les règles du jeu sont les suivantes:
+Les règles du jeu sont les suivantes: <br>
 Il y a une grille de 42 emplacements  répartis en 6 lignes et 7 colonnes.
 J'ai ajouté la possibilité de pouvoir jouer sur une grille qui peut comporter 4, 7 ou 20 colonnes et entre 4 et 20 lignes.
 Les jetons sont de 2 couleurs différentes et il y a 2 joueurs.
