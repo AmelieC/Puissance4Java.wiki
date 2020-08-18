@@ -5,11 +5,11 @@
 
 
 				         Puissance 4
-###Analyse:
+### Analyse:
 
 
 
-### Descriptif: 
+## Descriptif: 
 
 J'ai réaliser le jeu du puissance 4. <br>
 Les règles du jeu sont les suivantes: <br>
@@ -17,7 +17,7 @@ Il y a une grille de 42 emplacements  répartis en 6 lignes et 7 colonnes.
 J'ai ajouté la possibilité de pouvoir jouer sur une grille qui peut comporter 4, 7 ou 20 colonnes et entre 4 et 20 lignes.
 Les jetons sont de 2 couleurs différentes et il y a 2 joueurs.
 
-### La partie:
+## La partie:
 
 Pour commencer une partie le premier joueur choisit une couleur de pion et place son pion ou il veut. Ensuite c’est le joueur 2 qui va placer son pion là où il le souhaite.
 Pour gagner la partie, il suffit d’être le premier à aligner 4 jetons de sa couleur horizontalement et verticalement je n'ai malheureusement pas eu le temps d'implémenter le fait de pouvoir gagner en diagonale.
@@ -34,7 +34,7 @@ J’ai  bien utilisé la notion d'héritage ( un joueur hérite d’une personne
 
 
 
-Implémentation et robustesse: <br>
+##Implémentation et robustesse: <br>
 
 J’ai utilisé des exceptions pour vérifier chaque input du joueur ( pour vérifier qu’il n'entre pas une lettre quand on attend un chiffre par exemple) des if pour que le joueur place son jeton dans une colonne comprise entre 1 et 7 si la partie se joue avec une grille avec 7 colonne.
 Lorsqu’une colonne est remplie, le joueur ne peut plus y placer de jeton et si toute la grille est remplie alors il y a un match nul.
