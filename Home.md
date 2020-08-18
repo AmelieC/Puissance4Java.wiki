@@ -5,11 +5,11 @@
 
 
 				         Puissance 4
-### Analyse:
+## Analyse:
 
 
 
-## Descriptif: 
+### Descriptif: 
 
 J'ai réaliser le jeu du puissance 4. <br>
 Les règles du jeu sont les suivantes: <br>
@@ -23,7 +23,7 @@ Pour commencer une partie le premier joueur choisit une couleur de pion et place
 Pour gagner la partie, il suffit d’être le premier à aligner 4 jetons de sa couleur horizontalement et verticalement je n'ai malheureusement pas eu le temps d'implémenter le fait de pouvoir gagner en diagonale.
 Si lors d’une partie, la grille est remplie sans qu’il y est d’alignement de jetons, la partie est déclaré nulle.
 
-UML : <br>
+#### UML : <br>
 
 ![alt tag](https://user-images.githubusercontent.com/22935657/90554441-27f60500-e196-11ea-9945-32b455a9a2e4.png)
 
@@ -34,12 +34,12 @@ J’ai  bien utilisé la notion d'héritage ( un joueur hérite d’une personne
 
 
 
-##Implémentation et robustesse: <br>
+####Implémentation et robustesse: <br>
 
 J’ai utilisé des exceptions pour vérifier chaque input du joueur ( pour vérifier qu’il n'entre pas une lettre quand on attend un chiffre par exemple) des if pour que le joueur place son jeton dans une colonne comprise entre 1 et 7 si la partie se joue avec une grille avec 7 colonne.
 Lorsqu’une colonne est remplie, le joueur ne peut plus y placer de jeton et si toute la grille est remplie alors il y a un match nul.
 
-Bilan: <br>
+#### Bilan: <br>
 
 Réaliser ce projet seule m’a permis de vraiment me poser les bonnes questions, de cibler clairement les points qui me posaient problème avant.
 Je suis vraiment contente d’être arrivée à ce résultat même si ca a pris quelques années, je me sens plus à l’aise avec l’orienté objet et avec la maîtrise de java.
