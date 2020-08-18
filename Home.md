@@ -23,6 +23,9 @@ Pour commencer une partie le premier joueur choisit une couleur de pion et place
 Pour gagner la partie, il suffit d’être le premier à aligner 4 jetons de sa couleur horizontalement et verticalement je n'ai malheureusement pas eu le temps d'implémenter le fait de pouvoir gagner en diagonale.
 Si lors d’une partie, la grille est remplie sans qu’il y est d’alignement de jetons, la partie est déclaré nulle.
 
+UML : <br>
+
+https://user-images.githubusercontent.com/22935657/90554441-27f60500-e196-11ea-9945-32b455a9a2e4.png
 
 Mon projet a été réalisé en respectant l’architecture MVC ( modèle, vue, contrôleur).Chaque classe du modèle a son contrôleur. <br>
 Mes deux vues sont la vue console et la vue de l’interface graphique.
