@@ -1,11 +1,11 @@
-## Amélie Courtin							  
+* ## Amélie Courtin							  
 
 
 
 
 
 				         Puissance 4
-## Analyse:
+1. ## Analyse:
 
 
 
