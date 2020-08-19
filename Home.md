@@ -39,6 +39,8 @@ J’ai  bien utilisé la notion d'héritage ( un joueur hérite d’une personne
 J’ai utilisé des exceptions pour vérifier chaque input du joueur ( pour vérifier qu’il n'entre pas une lettre quand on attend un chiffre par exemple) des if pour que le joueur place son jeton dans une colonne comprise entre 1 et 7 si la partie se joue avec une grille avec 7 colonne.
 Lorsqu’une colonne est remplie, le joueur ne peut plus y placer de jeton et si toute la grille est remplie alors il y a un match nul.
 
+### Documentation :
+Manuel d'installation: Pour jouer à mon puissance 4 il suffit de télécharger le dossier contenant mon code sur mon GitHub (voir lien juste en dessous), de l'importer dans un workspace dans Eclipse puis de faire un "run" de la vue console ou de la vue GUI.
 #### Bilan: <br>
 
 Réaliser ce projet seule m’a permis de vraiment me poser les bonnes questions, de cibler clairement les points qui me posaient problème avant.
