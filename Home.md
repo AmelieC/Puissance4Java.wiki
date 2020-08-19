@@ -13,14 +13,14 @@
 
 J'ai réaliser le jeu du puissance 4. <br>
 Les règles du jeu sont les suivantes: <br>
-initialement, il y a une grille de 42 emplacements répartis en 6 lignes et 7 colonnes mais j'ai ajouté la possibilité de pouvoir jouer sur une grille qui peut comporter 4, 7 ou 20 colonnes et entre 4 et 20 lignes.
+Initialement, il y a une grille de 42 emplacements répartis en 6 lignes et 7 colonnes mais j'ai ajouté la possibilité de pouvoir jouer sur une grille qui peut comporter 4, 7 ou 20 colonnes et entre 4 et 20 lignes.
 Les jetons sont de 2 couleurs/symboles différentes et il y a 2 joueurs.
 
 ### La partie:
 
 Lorsque l'on démarre la vue console, on tombe sur un menu qui nous propose de lancer une partie ou de quitter, si on commence la partie les joueurs doivent entrer leur nom et un symbole ( R ou J ) leur sera attribué.
 Ils jouerons ensuite chacun leur tour. 
-Pour gagner la partie, il suffit d’être le premier à aligner 4 jetons de sa couleur horizontalement et verticalement, je n'ai malheureusement pas eu le temps d'implémenter le fait de pouvoir gagner en diagonale.
+Pour gagner la partie, il suffit d’être le premier à aligner 4 jetons de sa couleur horizontalement, verticalement et en diagonale.
 Si lors d’une partie, la grille est remplie sans qu’il y est d’alignement de jetons, la partie est déclaré nulle.
 
 #### UML : <br>
