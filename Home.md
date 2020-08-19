@@ -18,7 +18,7 @@ Les jetons sont de 2 couleurs/symboles différentes et il y a 2 joueurs.
 
 ### La partie:
 
-Lorsque l'on démarre la vue console, on tombe sur un menu qui nous propose de lancer une partie ou de quitter, si on commence la partie les joueurs doivent entrer leur nom et un symbole ( R ou J ) leur sera attribué.
+Lorsque l'on démarre la vue console, on tombe sur un menu qui nous propose de lancer une partie ou de quitter, si on commence la partie les joueurs choisissent la taille de leur grille puis ils doivent entrer leur nom et un symbole ( R ou J ) leur sera attribué.
 Ils jouerons ensuite chacun leur tour. 
 Pour gagner la partie, il suffit d’être le premier à aligner 4 jetons de sa couleur horizontalement, verticalement et en diagonale.
 Si lors d’une partie, la grille est remplie sans qu’il y est d’alignement de jetons, la partie est déclaré nulle.
